@@ -1,0 +1,11 @@
+movie_id,title,overview,genres,keywords,cast,crew
+1,The Avengers,Earth's mightiest heroes must come together to stop a threat to the planet.,Action|Adventure|Sci-Fi,superhero team|alien|saving the world,Robert Downey Jr.|Chris Evans|Scarlett Johansson,Joss Whedon
+2,Avengers: Endgame,"After the devastating events, the remaining Avengers assemble once more.",Action|Adventure|Drama,time travel|snap|superhero,Robert Downey Jr.|Chris Evans|Chris Hemsworth,Anthony Russo
+3,Interstellar,A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.,Adventure|Drama|Sci-Fi,space travel|wormhole|future,Matthew McConaughey|Anne Hathaway,Christopher Nolan
+4,Inception,A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea.,Action|Adventure|Sci-Fi,dream|subconscious|thief,Leonardo DiCaprio|Joseph Gordon-Levitt,Christopher Nolan
+5,The Dark Knight,"Batman faces the Joker, a criminal mastermind causing chaos across Gotham City.",Action|Crime|Drama,vigilante|joker|superhero,Christian Bale|Heath Ledger,Christopher Nolan
+6,Iron Man,"After being held captive, Tony Stark creates a suit of armor to escape and becomes a superhero.",Action|Sci-Fi,armor|technology|superhero,Robert Downey Jr.|Gwyneth Paltrow,Jon Favreau
+7,The Martian,An astronaut becomes stranded on Mars and must rely on his ingenuity to survive until rescue.,Adventure|Drama|Sci-Fi,mars|survival|astronaut,Matt Damon|Jessica Chastain,Ridley Scott
+8,Gravity,Two astronauts work together to survive after an accident leaves them stranded in space.,Drama|Sci-Fi|Thriller,space|survival|astronaut,Sandra Bullock|George Clooney,Alfonso Cuarón
+9,Thor,The powerful but arrogant god Thor must learn humility before he can protect others.,Action|Adventure|Fantasy,god|hammer|superhero,Chris Hemsworth|Natalie Portman,Kenneth Branagh
+10,Guardians of the Galaxy,A group of intergalactic criminals must pull together to stop a fanatical warrior with plans to purge the universe.,Action|Adventure|Comedy,space|team|guardians,Chris Pratt|Zoe Saldana,James Gunn
